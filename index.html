@@ -29,6 +29,7 @@
 
 <div id="pl" class="pl" aria-hidden="true"><span class="pl__mark">А</span><span class="pl__name">Ах! Цветочек!</span><span class="pl__bar"><i></i></span></div>
 <div id="prog" aria-hidden="true"></div>
+<div class="spot" aria-hidden="true"></div>
 
 <header class="hdr" data-hdr>
   <a class="lg" href="#top" aria-label="Ах! Цветочек! — на главную">
@@ -45,24 +46,39 @@
 
 <main>
 <section class="hero" id="top">
-  <div class="hero__scene" aria-hidden="true"><img src="img/ah-cvetochek-krsk/hero-lg.webp" alt="" width="1440" height="810" fetchpriority="high"></div>
-  <div class="hero__shade" aria-hidden="true"></div>
-  <div class="hero__frame" aria-hidden="true"></div>
+  <div class="hero__bg" aria-hidden="true">
+    <span class="hero__grid"></span>
+    <span class="hero__glow hero__glow--a" data-par="0.08"></span>
+    <span class="hero__glow hero__glow--b" data-par="0.12"></span>
+  </div>
   <div class="wrap hero__in">
-    <span class="h-kick">Цветочный магазин · Красноярск · ★ 4,8 на 2ГИС</span>
-    <h1>Собираю <em>букеты на заказ</em> для жителей Красноярска — чтобы вы дарили цветы, а не искали их по городу</h1>
-    <p class="hero__sub">Как это устроено: вы пишете повод и сумму — я подбираю цветы, показываю готовый букет и привожу его в день заказа.</p>
-    <div class="hero__cta">
-      <a class="btn-gold" href="https://wa.me/79016252555?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20%C2%AB%D0%90%D1%85!%20%D0%A6%D0%B2%D0%B5%D1%82%D0%BE%D1%87%D0%B5%D0%BA!%C2%BB.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%B4%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D1%8C%20%D0%B1%D1%83%D0%BA%D0%B5%D1%82%20%E2%80%94%20%D0%BF%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%2C%20%D0%BF%D0%BE%D0%B6%D0%B0%D0%BB%D1%83%D0%B9%D1%81%D1%82%D0%B0." target="_blank" rel="noopener"><span>Подобрать букет</span><i>→</i></a>
-      <p class="hero__after">После нажатия откроется WhatsApp с готовым сообщением — останется нажать «Отправить». Ответим с вариантами и ценами.</p>
+    <div class="hero__copy">
+      <span class="h-kick">Цветочный магазин · Красноярск · ★ 4,8 на 2ГИС</span>
+      <h1>Собираю <em>букеты на заказ</em> для жителей Красноярска — чтобы вы дарили цветы, а не искали их по городу</h1>
+      <p class="hero__sub">Как это устроено: вы пишете повод и сумму — я подбираю цветы, показываю готовый букет и привожу его в день заказа.</p>
+      <div class="hero__cta">
+        <a class="btn-gold" href="https://wa.me/79016252555?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20%C2%AB%D0%90%D1%85!%20%D0%A6%D0%B2%D0%B5%D1%82%D0%BE%D1%87%D0%B5%D0%BA!%C2%BB.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%B4%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D1%8C%20%D0%B1%D1%83%D0%BA%D0%B5%D1%82%20%E2%80%94%20%D0%BF%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%2C%20%D0%BF%D0%BE%D0%B6%D0%B0%D0%BB%D1%83%D0%B9%D1%81%D1%82%D0%B0." target="_blank" rel="noopener"><span>Подобрать букет</span><i>→</i></a>
+        <p class="hero__after">После нажатия откроется WhatsApp с готовым сообщением — останется нажать «Отправить». Ответим с вариантами и ценами.</p>
+      </div>
+      <a class="hero__alt" href="#catalog">Сначала посмотреть каталог ↓</a>
+      <ul class="hero__stats">
+        <li>★ <b>4,8</b> · 586 отзывов</li>
+        <li><b>333</b> фото в карточке 2ГИС</li>
+        <li>круглосуточно</li>
+        <li><b>45</b> позиций в прайсе</li>
+      </ul>
     </div>
-    <a class="hero__alt" href="#catalog">Сначала посмотреть каталог ↓</a>
-    <ul class="hero__stats">
-      <li>★ <b>4,8</b> · 586 отзывов</li>
-      <li><b>333</b> фото в карточке 2ГИС</li>
-      <li>круглосуточно</li>
-      <li><b>45</b> позиций в прайсе</li>
-    </ul>
+    <div class="hero__media">
+      <span class="hero__mono" aria-hidden="true">А</span>
+      <div class="hero__frame" data-hero-frame>
+        <figure class="hero__photo">
+          <img src="img/ah-cvetochek-krsk/hero-lg.webp" alt="Ах! Цветочек! — цветы в Красноярске" width="1440" height="810" fetchpriority="high">
+          <span class="hero__sheen" aria-hidden="true"></span>
+        </figure>
+      </div>
+      <div class="hero__badge hero__badge--rating" data-par="-0.05"><b>★ 4,8</b><small>586 отзывов на 2ГИС</small></div>
+      <div class="hero__badge hero__badge--photos" data-par="0.06"><b>333</b><small>фото в карточке</small></div>
+    </div>
   </div>
   <div class="hero__scr" aria-hidden="true">Листайте<i></i></div>
 </section>
@@ -114,11 +130,43 @@
   </div>
 </section>
 
+<section class="sec quizsec" id="quiz">
+  <div class="wrap">
+    <div class="sec__head" data-rv>
+      <div class="sec__tl"><span class="sec__num">03 · Подбор букета</span><h2>Подберите букет <em>за 30 секунд</em></h2></div>
+      <p class="sec__lead">Два вопроса — и сообщение с вашим запросом готово. Останется открыть чат и нажать «Отправить».</p>
+    </div>
+    <div class="quiz" data-quiz data-wa="79016252555" data-chat="https://wa.me/79016252555?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20%C2%AB%D0%90%D1%85!%20%D0%A6%D0%B2%D0%B5%D1%82%D0%BE%D1%87%D0%B5%D0%BA!%C2%BB.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%B4%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D1%8C%20%D0%B1%D1%83%D0%BA%D0%B5%D1%82%20%E2%80%94%20%D0%BF%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%2C%20%D0%BF%D0%BE%D0%B6%D0%B0%D0%BB%D1%83%D0%B9%D1%81%D1%82%D0%B0." data-qlabel="Написать в WhatsApp">
+      <div class="quiz__step" data-qstep="1">
+        <p class="quiz__q"><span>01</span>Какой повод?</p>
+        <div class="quiz__opts">
+          <button type="button" class="qopt" data-q="occ" data-v="День рождения">День рождения</button><button type="button" class="qopt" data-q="occ" data-v="Свидание">Свидание</button><button type="button" class="qopt" data-q="occ" data-v="8 Марта">8 Марта</button><button type="button" class="qopt" data-q="occ" data-v="Свадьба">Свадьба</button><button type="button" class="qopt" data-q="occ" data-v="Благодарность">Благодарность</button><button type="button" class="qopt" data-q="occ" data-v="Просто так">Просто так</button>
+        </div>
+      </div>
+      <div class="quiz__step" data-qstep="2" hidden>
+        <p class="quiz__q"><span>02</span>На какой бюджет?</p>
+        <div class="quiz__opts">
+          <button type="button" class="qopt" data-q="bud" data-v="до 2 000 ₽">до 2 000 ₽</button><button type="button" class="qopt" data-q="bud" data-v="2 000–5 000 ₽">2 000–5 000 ₽</button><button type="button" class="qopt" data-q="bud" data-v="5 000–10 000 ₽">5 000–10 000 ₽</button><button type="button" class="qopt" data-q="bud" data-v="от 10 000 ₽">от 10 000 ₽</button>
+        </div>
+        <button type="button" class="quiz__back" data-qback>← Назад</button>
+      </div>
+      <div class="quiz__res" data-qres hidden>
+        <p class="quiz__rt">Запрос готов</p>
+        <p class="quiz__rm" data-qmsg></p>
+        <div class="quiz__ract">
+          <a class="btn-gold" data-qlink href="#" target="_blank" rel="noopener"><span>Написать в WhatsApp</span><i>→</i></a>
+          <button type="button" class="cbtn" data-qcopy>Скопировать текст</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 
 <section class="sec price" id="price">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">03 · Прайс</span><h2>Цены <em>без сюрпризов</em></h2></div>
+      <div class="sec__tl"><span class="sec__num">04 · Прайс</span><h2>Цены <em>без сюрпризов</em></h2></div>
       <p class="sec__lead">45 позиций из прайса салона в 2ГИС. Выберите категорию — покажем состав и стоимость.</p>
     </div>
     <div data-tabs><div class="tabs" role="tablist"><button type="button" class="tb on" data-tab="g0" role="tab">Цветы</button></div><div class="panel on" data-panel="g0"><div class="plists"><ul class="plist"><li><span>Гигантские розы</span><b>390 ₽</b></li><li><span>Роза кустовая</span><b>400 ₽</b></li><li><span>Роза Кэндллайт</span><b>500 ₽</b></li><li><span>Сборная композиция в шляпной коробке</span><b>5500 ₽</b></li><li><span>Гортензия</span><b>1500 ₽</b></li><li><span>Кустовая хризантема</span><b>от 250 ₽</b></li><li><span>Комплимент</span><b>950 ₽</b></li><li><span>Комплект</span><b>2000 ₽</b></li><li><span>моно букет из кустовой розы</span><b>2550 ₽</b></li><li><span>Сборный букет</span><b>3500 ₽</b></li><li><span>Сборный букет</span><b>3100 ₽</b></li><li><span>Комплимент</span><b>1400 ₽</b></li><li><span>Радужная шляпная коробочка</span><b>3050 ₽</b></li><li><span>Яркий Букет</span><b>3200 ₽</b></li><li><span>Нежный букет</span><b>6200 ₽</b></li><li><span>Солнечный комплимент</span><b>2100 ₽</b></li><li><span>Композиция в шляпной коробке</span><b>3300 ₽</b></li><li><span>кружевные диантусы</span><b>150 ₽</b></li><li><span>Гортензия</span><b>1500 ₽</b></li><li><span>Кустовая роза</span><b>380 ₽</b></li><li><span>Сборный букет</span><b>4250 ₽</b></li><li><span>Сборный букет</span><b>4450 ₽</b></li><li><span>Облако в шляпной коробке</span><b>2550 ₽</b></li></ul><ul class="plist"><li><span>Композиция в шляпной коробочке</span><b>2550 ₽</b></li><li><span>Композиция в сумочке</span><b>3500 ₽</b></li><li><span>Композиция в сумочке</span><b>3500 ₽</b></li><li><span>Сборный букет</span><b>6000 ₽</b></li><li><span>Кустовая роза</span><b>400 ₽</b></li><li><span>Букет диантусов</span><b>1900 ₽</b></li><li><span>Классика из роз</span><b>13500 ₽</b></li><li><span>моно букет из хризантем</span><b>2750 ₽</b></li><li><span>Мокко</span><b>5300 ₽</b></li><li><span>Мармелад</span><b>2550 ₽</b></li><li><span>Классика из хризантем</span><b>3650 ₽</b></li><li><span>Сборный букет L</span><b>5700 ₽</b></li><li><span>Сборный букет комплимент</span><b>2550 ₽</b></li><li><span>Франция</span><b>3700 ₽</b></li><li><span>Зимний букет</span><b>3340 ₽</b></li><li><span>Контраст</span><b>3200 ₽</b></li><li><span>Кружевные диантусы</span><b>4200 ₽</b></li><li><span>Ель М</span><b>2499 ₽</b></li><li><span>Ель S</span><b>1500 ₽</b></li><li><span>Комплимент</span><b>2100 ₽</b></li><li><span>Кустовая роза</span><b>400 ₽</b></li><li><span>Кустовая роза</span><b>400 ₽</b></li></ul></div></div></div><p class="price-note">Цены из карточки 2ГИС на сегодня. Актуальную стоимость уточняйте в мессенджере или по телефону.</p>
@@ -128,7 +176,7 @@
 <section class="sec" id="photos">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">04 · Фото</span><h2>Фото <em>из карточки</em></h2></div>
+      <div class="sec__tl"><span class="sec__num">05 · Фото</span><h2>Фото <em>из карточки</em></h2></div>
       <p class="sec__lead">333 фото в карточке 2ГИС — здесь лучшие из них. Нажмите на фото, чтобы открыть крупно.</p>
     </div>
     <div class="gal">
@@ -150,7 +198,7 @@
 <section class="sec sec--alt" id="reviews">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">05 · Отзывы</span><h2>Что говорят <em>клиенты</em></h2></div>
+      <div class="sec__tl"><span class="sec__num">06 · Отзывы</span><h2>Что говорят <em>клиенты</em></h2></div>
       <p class="sec__lead">4,8 на 2ГИС · 586 оценок в карточке 2ГИС.</p>
     </div>
     <div class="revs">
@@ -167,7 +215,7 @@
 <section class="sec" id="how">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">06 · Как заказать</span><h2>От идеи до <em>букета</em></h2></div>
+      <div class="sec__tl"><span class="sec__num">07 · Как заказать</span><h2>От идеи до <em>букета</em></h2></div>
     </div>
     <div class="steps">
       <div class="step" data-rv><span class="step__n">01</span><h3 class="step__t">Выбираете букет</h3><p class="step__d">Смотрите каталог и прайс на сайте или сразу пишете в мессенджер — подскажем, что подойдёт.</p></div>
@@ -181,7 +229,7 @@
 <section class="sec sec--alt" id="faq">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">07 · Вопросы</span><h2>Частые <em>вопросы</em></h2></div>
+      <div class="sec__tl"><span class="sec__num">08 · Вопросы</span><h2>Частые <em>вопросы</em></h2></div>
     </div>
     <div class="faq">
       <details class="acc" data-rv>
@@ -207,7 +255,7 @@
 <section class="sec" id="contacts">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">08 · Контакты</span><h2>Напишите — <em>подберём</em> букет</h2></div>
+      <div class="sec__tl"><span class="sec__num">09 · Контакты</span><h2>Напишите — <em>подберём</em> букет</h2></div>
       <p class="sec__lead">Ответим в мессенджере или по телефону, предложим варианты и назовём цену.</p>
     </div>
     <div class="cont__grid">
